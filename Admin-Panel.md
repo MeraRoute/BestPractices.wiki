@@ -32,3 +32,5 @@
 * In form fields, Front-end validation is must compulsory.
 * Provide proper error messages of validation.
 * For file upload, Mostly use FILE TYPE validation(Like, Excel, PDF, DOC file etc.).
+* `High-lite` the form fields with ERROR.
+* Display Asterisk(*) for the `REQUIRED` fields.
