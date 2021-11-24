@@ -10,3 +10,13 @@
 * When a user enters all digits of OTP then its verification process should auto start. Show message : `Invalid OTP` if entered OTP is wrong.
 * With `OTP time up`, the time up watch icon will be replaced by the `Resend OTP` button and Verify button will also be there. 
 
+## Exit from the app
+* Users will exit from the app only from Home Screen. We will give notification. Press back again to exit. With every back button, the user will gradually land on the Home screen.
+* Do not expire `USER SESSION` automatically after certain amount of time. `SESSION` will expire ONLY when User `LOGOUT` manually from app. * In most of the cases after OTP verification, User will land directly on the home screen._(Some Exception cases may arise based on Requirement)_
+
+## Contact Sync
+* Sync all contacts for the First time only in one devise per user.
+* After successful contact sync, Sync only newly added/updated contacts. **(DO NOT SYNC ALL CONTACTS EACH TIME)**
+* Double rendering of contacts should not happen.
+
+
