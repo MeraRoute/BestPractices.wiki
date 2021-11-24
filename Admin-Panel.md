@@ -13,4 +13,15 @@
   1. If User modifies details on a page & Tries to leave page, Display warning notification with confirmation. Perform action based on the selection by user.
   2. If User modifies details on a page & rolls it back, Do not display any notification.
 
+## Listing & Pagination
+* Always perform `SERVER SIDE` Pagination.
+* Always check sorting of each column in table listing. Make sure no warnings & JS Errors exists.
+
+## Search Function
+* Search should also needs to perform on `SERVER SIDE`.
+* Standard pagination size is `20`, this can be changed based on the requirement.
+* Search needs to be performed in `all columns` of table.
+* `Case Insensitive` search needs to be performed.
+* Sometimes special characters needs to be ignored in search feature**(Confirmation needs to be taken for this, Which characters needs to be skipped)**.
+
 
