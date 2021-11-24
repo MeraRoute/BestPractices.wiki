@@ -1,10 +1,10 @@
 ## Action Performed Notification
 * When any action gets performed(`Add` / `Update` / `Delete`), system should display proper FLASH Notification Messages.
-* On browser back button, system should display latest details** (DO NOT DISPLAY OLD DETAILS)**.
+* On browser back button, system should display latest details **(DO NOT DISPLAY OLD DETAILS)**.
 
 ## Delete Feature
 * When DELETE action gets performed display confirmation popup to user with proper warning message and Based on the chosen action perform the action.
-* Try to use [SWAL](https://sweetalert2.github.io/) library for confirmation popup**(DO NOT USE JAVASCRIPT CONFIRMATION ALERT BOX)**.
+* Try to use [SWAL](https://sweetalert2.github.io/) library for confirmation popup **(DO NOT USE JAVASCRIPT CONFIRMATION ALERT BOX)**.
 
 ## Cancel Feature
 * When user tries to `leave` a page or click on `CANCEL` button, use a `DIRTY` check to notify a warning message of data loss.
@@ -25,8 +25,8 @@
 * Sometimes special characters needs to be ignored in search feature**(Confirmation needs to be taken for this, Which characters needs to be skipped)**.
 
 ## Sorting Feature
-* Mostly by default sorting needs to be performed on `MODIFIED DATE`(Confirmation needs to be taken for this).
-* In case of alphabetical column, Mostly default sort order will be `ASCENDING ORDER`(Confirmation needs to be taken for this)..
+* Mostly by default sorting needs to be performed on `MODIFIED DATE` _(Confirmation needs to be taken for this)_.
+* In case of alphabetical column, Mostly default sort order will be `ASCENDING ORDER` _(Confirmation needs to be taken for this)_.
 
 ## Validations
 * In form fields, Front-end validation is must compulsory.
