@@ -17,11 +17,18 @@
 * Always perform `SERVER SIDE` Pagination.
 * Always check sorting of each column in table listing. Make sure no warnings & JS Errors exists.
 
-## Search Function
+## Search Feature
 * Search should also needs to perform on `SERVER SIDE`.
 * Standard pagination size is `20`, this can be changed based on the requirement.
 * Search needs to be performed in `all columns` of table.
 * `Case Insensitive` search needs to be performed.
 * Sometimes special characters needs to be ignored in search feature**(Confirmation needs to be taken for this, Which characters needs to be skipped)**.
 
+## Sorting Feature
+* Mostly by default sorting needs to be performed on `MODIFIED DATE`(Confirmation needs to be taken for this).
+* In case of alphabetical column, Mostly default sort order will be `ASCENDING ORDER`(Confirmation needs to be taken for this)..
 
+## Validations
+* In form fields, Front-end validation is must compulsory.
+* Provide proper error messages of validation.
+* For file upload, Mostly use FILE TYPE validation(Like, Excel, PDF, DOC file etc.).
